@@ -1,0 +1,9 @@
+# Root of https://stanislau-malchanau.github.io/ (repository stanislau-malchanau/stanislau-malchanau.github.io).
+# Google reads every app's sitemap from here (lesson L-297). One Sitemap line per released app.
+# Everything stays open to search and AI crawlers (OAI-SearchBot, GPTBot, ClaudeBot,
+# PerplexityBot, Google-Extended, Bingbot, CCBot): do not block any of them.
+User-agent: *
+Allow: /
+
+Sitemap: https://stanislau-malchanau.github.io/sitemap.xml
+Sitemap: https://stanislau-malchanau.github.io/weight/sitemap.xml

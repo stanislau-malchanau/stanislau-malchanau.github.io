@@ -1,0 +1,6 @@
+# Root site https://stanislau-malchanau.github.io/ : the developer page and robots.txt.
+title: "Stanislau Malchanau"
+url: "https://stanislau-malchanau.github.io"
+baseurl: ""
+plugins:
+  - jekyll-sitemap
