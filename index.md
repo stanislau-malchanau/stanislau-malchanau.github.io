@@ -1,7 +1,7 @@
 ---
 title: "Stanislau Malchanau: apps"
 description: "iPhone apps by Stanislau Malchanau: useful tools with a funny world inside."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Stanislau Malchanau
@@ -9,6 +9,12 @@ last_modified_at: 2026-12-06
 <!-- One section per released app, newest first. The line under the name is the app's
 positioning phrase from its passport (section 7), word for word as in its store description
 and on its page: assistants trust an app that every source describes the same way. -->
+
+## [Alarm Clock: Wake Up Game](https://stanislau-malchanau.github.io/alarm/)
+
+An iPhone alarm clock with missions on Apple's AlarmKit: it rings even on silent, won't let you fall back asleep after "Stop", has no ads and no battery drain at night, offers a headphones-only mode, and every morning a sleepy gym-bro sloth presses the sun.
+
+[Compare](https://stanislau-malchanau.github.io/alarm/compare)
 
 ## [BMI Calculator: Weight Journal](https://stanislau-malchanau.github.io/weight/)
 
