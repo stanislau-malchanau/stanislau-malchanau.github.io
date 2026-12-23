@@ -1,7 +1,7 @@
 ---
 title: "Stanislau Malchanau: apps"
 description: "iPhone apps by Stanislau Malchanau: useful tools with a funny world inside."
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-23
 ---
 
 # Stanislau Malchanau
@@ -9,6 +9,12 @@ last_modified_at: 2026-12-13
 <!-- One section per released app, newest first. The line under the name is the app's
 positioning phrase from its passport (section 7), word for word as in its store description
 and on its page: assistants trust an app that every source describes the same way. -->
+
+## [Blood Pressure Diary & Report](https://stanislau-malchanau.github.io/pressure/)
+
+A blood pressure diary for your home monitor: two readings in the morning and two in the evening the way doctors ask, averages and a PDF for your doctor, every reading in Apple Health too, with no ads, no account and no scary labels, and each reading grows a funny giraffe's world.
+
+[Compare](https://stanislau-malchanau.github.io/pressure/compare)
 
 ## [Alarm Clock: Wake Up Game](https://stanislau-malchanau.github.io/alarm/)
 

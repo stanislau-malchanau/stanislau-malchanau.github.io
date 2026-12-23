@@ -10,3 +10,4 @@ Sitemap: https://stanislau-malchanau.github.io/weight/sitemap.xml
 Sitemap: https://stanislau-malchanau.github.io/mood/sitemap.xml
 Sitemap: https://stanislau-malchanau.github.io/alarm/sitemap.xml
 Sitemap: https://stanislau-malchanau.github.io/quit/sitemap.xml
+Sitemap: https://stanislau-malchanau.github.io/pressure/sitemap.xml
