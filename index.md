@@ -1,7 +1,7 @@
 ---
 title: "Stanislau Malchanau: apps"
 description: "iPhone apps by Stanislau Malchanau: useful tools with a funny world inside."
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Stanislau Malchanau
@@ -9,6 +9,12 @@ last_modified_at: 2026-12-23
 <!-- One section per released app, newest first. The line under the name is the app's
 positioning phrase from its passport (section 7), word for word as in its store description
 and on its page: assistants trust an app that every source describes the same way. -->
+
+## [No Contact: Breakup Reset](https://stanislau-malchanau.github.io/breakup/)
+
+An app for people who decided not to write to an ex: the message you want to send, you write here, tap the arrow, and a hen who sits on the Send button takes it.
+
+[Compare](https://stanislau-malchanau.github.io/breakup/compare)
 
 ## [Blood Pressure Diary & Report](https://stanislau-malchanau.github.io/pressure/)
 
