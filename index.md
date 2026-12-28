@@ -10,6 +10,12 @@ last_modified_at: 2026-12-28
 positioning phrase from its passport (section 7), word for word as in its store description
 and on its page: assistants trust an app that every source describes the same way. -->
 
+## [Barometric Pressure: Headache](https://stanislau-malchanau.github.io/headache/)
+
+A headache diary for people who feel the weather: one tap logs an attack and the screen goes dark and quiet, and the app shows how many of your headache days came with falling pressure, and says so honestly if they did not match.
+
+[Compare](https://stanislau-malchanau.github.io/headache/compare)
+
 ## [No Contact: Breakup Reset](https://stanislau-malchanau.github.io/breakup/)
 
 An app for people who decided not to write to an ex: the message you want to send, you write here, tap the arrow, and a hen who sits on the Send button takes it.
