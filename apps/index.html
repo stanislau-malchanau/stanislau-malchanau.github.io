@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>7tam: all our iPhone apps</title>
+<meta name="description" content="Every app by 7tam in one place: habits, quitting vaping, savings, mood, weight, focus and games for iPhone.">
+<link rel="canonical" href="https://stanislau-malchanau.github.io/apps/">
+<link rel="icon" href="icons/habits.jpg">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<style>
+  :root { --page: #f2f2f7; --card: #ffffff; --text: #000000; --soft: #5b5b60; --button: #000000; --on-button: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --page: #000000; --card: #1c1c1e; --text: #ffffff; --soft: #a5a5ac; --button: #ffffff; --on-button: #000000; }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--page); color: var(--text);
+    font: 1rem/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 58rem; margin: 0 auto;
+    padding: calc(2.5rem + env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) calc(2.5rem + env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  }
+  header { text-align: center; margin-bottom: 2rem; }
+  h1 { font: 800 3rem/1 ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", Roboto, sans-serif; letter-spacing: -.02em; }
+  header p { margin-top: .75rem; font-size: 1.125rem; color: var(--soft); text-wrap: balance; }
+  ul { list-style: none; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
+  li {
+    position: relative; background: var(--card); border-radius: 1.875rem; padding: .875rem;
+    display: grid; grid-template-columns: 4.75rem 1fr; gap: .875rem; align-content: space-between; align-items: center;
+  }
+  img { width: 4.75rem; height: 4.75rem; border-radius: 1.0625rem; display: block; }
+  h2 { font-size: 1.0625rem; line-height: 1.25; font-weight: 700; }
+  li p { margin-top: .1875rem; font-size: .9375rem; color: var(--soft); }
+  a.get {
+    grid-column: 1 / -1; min-height: 3rem; border-radius: 1rem; background: var(--button); color: var(--on-button);
+    display: grid; place-items: center; font-size: 1.0625rem; font-weight: 600; text-decoration: none;
+  }
+  a.get::after { content: ""; position: absolute; inset: 0; border-radius: 1.875rem; }  /* the whole card opens the App Store */
+  a.get:active { opacity: .7; }
+  a:focus-visible { outline: 3px solid var(--soft); outline-offset: 3px; }
+  footer { margin-top: 2rem; text-align: center; font-size: .8125rem; color: var(--soft); }
+  footer a { color: inherit; display: inline-block; padding: .875rem; font-size: .9375rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>7tam</h1>
+  <p>iPhone apps that do something useful and look a little silly</p>
+</header>
+<main>
+  <ul>
+    <li>
+      <img src="icons/habits.jpg" alt="" width="76" height="76">
+      <div><h2>Habit Tracker: Game &amp; Friends</h2><p>Every habit builds a house in a hedgehog’s village. Share one with a friend.</p></div>
+      <a class="get" href="https://apps.apple.com/app/id6824098857?pt=121604783&amp;ct=bio&amp;mt=8" aria-label="Download Habit Tracker: Game &amp; Friends">Download</a>
+    </li>
+    <li>
+      <img src="icons/quit.jpg" alt="" width="76" height="76">
+      <div><h2>Vape Tracker: Quit Vaping</h2><p>Craving? One tap, then 2 minutes of breathing with a red panda.</p></div>
+      <a class="get" href="https://apps.apple.com/app/id6826943436?pt=121604783&amp;ct=bio&amp;mt=8" aria-label="Download Vape Tracker: Quit Vaping">Download</a>
+    </li>
+    <li>
+      <img src="icons/budget.jpg" alt="" width="76" height="76">
+      <div><h2>Savings Challenge &amp; Budget</h2><p>Log an expense in a second, watch your goals fill up. No ads, no banks.</p></div>
+      <a class="get" href="https://apps.apple.com/app/id6836032517?pt=121604783&amp;ct=bio&amp;mt=8" aria-label="Download Savings Challenge &amp; Budget">Download</a>
+    </li>
+    <li>
+      <img src="icons/mood.jpg" alt="" width="76" height="76">
+      <div><h2>Couples Journal: Mood Diary</h2><p>A mood and gratitude journal that grows into a paper book, for one or for two.</p></div>
+      <a class="get" href="https://apps.apple.com/app/id6830217784?pt=121604783&amp;ct=bio&amp;mt=8" aria-label="Download Couples Journal: Mood Diary">Download</a>
+    </li>
+    <li>
+      <img src="icons/weight.jpg" alt="" width="76" height="76">
+      <div><h2>BMI Calculator: Weight Journal</h2><p>A calm weight trend instead of daily jumps, kept by a capybara nothing can upset.</p></div>
+      <a class="get" href="https://apps.apple.com/app/id6840687482?pt=121604783&amp;ct=bio&amp;mt=8" aria-label="Download BMI Calculator: Weight Journal">Download</a>
+    </li>
+    <li>
+      <img src="icons/focus.jpg" alt="" width="76" height="76">
+      <div><h2>Cat Pomodoro: Cute Study Timer</h2><p>A study timer. You focus, a cat captain sails to the next island.</p></div>
+      <a class="get" href="https://apps.apple.com/app/id6822272100?pt=121604783&amp;ct=bio&amp;mt=8" aria-label="Download Cat Pomodoro: Cute Study Timer">Download</a>
+    </li>
+    <li>
+      <img src="icons/animal.jpg" alt="" width="76" height="76">
+      <div><h2>Animal Match: Cute Zoo Puzzle</h2><p>Match three of the same animal until the board is empty.</p></div>
+      <a class="get" href="https://apps.apple.com/app/id6738354347?pt=121604783&amp;ct=bio&amp;mt=8" aria-label="Download Animal Match: Cute Zoo Puzzle">Download</a>
+    </li>
+    <li>
+      <img src="icons/piglet.jpg" alt="" width="76" height="76">
+      <div><h2>Sparkle Piglet</h2><p>Get a piglet past a farmer and his angry dogs.</p></div>
+      <a class="get" href="https://apps.apple.com/app/id1541462687?pt=121604783&amp;ct=bio&amp;mt=8" aria-label="Download Sparkle Piglet">Download</a>
+    </li>
+  </ul>
+</main>
+<footer>
+  <a href="/">Support and privacy</a>
+  <p>iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+</footer>
+<script>
+  // ?from=instagram in the profile link becomes the App Store campaign "bio-instagram"
+  const from = (new URLSearchParams(location.search).get("from") || "").replace(/[^a-z]/g, "").slice(0, 20);
+  if (from) for (const a of document.querySelectorAll("a.get")) a.href = a.href.replace("ct=bio", "ct=bio-" + from);
+</script>
+</body>
+</html>
